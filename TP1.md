@@ -12,11 +12,11 @@ On a créer dans notre cas le vlan 10 :
 
 Qu'on a par la suite ajouter à la liste des interfaces :
 
-<img width="1250" height="544" alt="image" src="https://github.com/user-attachments/assets/fdfd8943-7f18-412a-b6ec-c31101ed91d5" />
+<img width="750" height="350" alt="image" src="https://github.com/user-attachments/assets/fdfd8943-7f18-412a-b6ec-c31101ed91d5" />
 
-On a ensuite été dans les paramètres de l'interface pour la configurer. On l'a activé puis donné une adresse ip, ici _10.1.0.254/24_
+On a ensuite été dans les paramètres de l'interface pour la configurer. On l'a activé puis donné une adresse ip, ici `10.1.0.254/24`
 
-<img width="1327" height="814" alt="image" src="https://github.com/user-attachments/assets/71152350-665c-4627-ab7b-2e0b330c0119" />
+<img width="750" height="350" alt="image" src="https://github.com/user-attachments/assets/71152350-665c-4627-ab7b-2e0b330c0119" />
 
 On a ensuite créer une règle _any/any_ pour le Firewall de l'interface.
 
@@ -28,11 +28,11 @@ Your configuration is most likely good if
 on your server and try to ping www.google.com
 • The vlan configuration will be validated later 
 
-<img width="1446" height="561" alt="image" src="https://github.com/user-attachments/assets/7afd5d90-b4b3-4e6c-bf2b-beef780884f6" />
+<img width="750" height="350" alt="image" src="https://github.com/user-attachments/assets/7afd5d90-b4b3-4e6c-bf2b-beef780884f6" />
 
-On a été activé le _DHCP_ de l'interface et donné un pool d'adresse de 10.1.0.50 à 10.1.0.100 :
+On a été activé le _DHCP_ de l'interface et donné un pool d'adresse de `10.1.0.50` à `10.1.0.100` :
 
-<img width="1450" height="832" alt="image" src="https://github.com/user-attachments/assets/1e89882f-f4f4-42d4-b1f3-e6cd888e6c26" />
+<img width="750" height="350" alt="image" src="https://github.com/user-attachments/assets/ebf9f350-95f3-4fa2-ad6a-3aad45af1325" />
 
 IL ME HANTE !!! 0_0
 
