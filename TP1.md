@@ -1,1 +1,8 @@
+# Installation
+
+On ne va pas trop tarder sur la partie installation mais c'est juste pour préciser qu'on a bien rename les interfaces _LAN_ et _OPT1_ en _MGM_ et _VMNet_.
+
+
+
 <img width="1500" height="1001" alt="image" src="https://github.com/user-attachments/assets/dec9f9f8-9067-42ac-84b9-bf90c019e15d" />
+
