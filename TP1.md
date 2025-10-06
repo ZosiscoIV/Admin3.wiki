@@ -6,11 +6,11 @@ On ne va pas trop tarder sur la partie installation mais c'est juste pour préci
 
 # Configuration
 
-On a créer dans notre cas le vlan 10 :
+We created our vlan with the number 10 :
 
 <img width="750" height="350" alt="image" src="https://github.com/user-attachments/assets/991b8351-bf8c-42a6-8379-ab1ceb7045ac" />
 
-Qu'on a par la suite ajouter à la liste des interfaces :
+Then we add it on the interface list :
 
 <img width="750" height="350" alt="image" src="https://github.com/user-attachments/assets/fdfd8943-7f18-412a-b6ec-c31101ed91d5" />
 
