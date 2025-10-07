@@ -20,14 +20,6 @@ On a ensuite été dans les paramètres de l'interface pour la configurer. On l'
 
 On a ensuite créer une règle _any/any_ pour le Firewall de l'interface.
 
-Par contre, j'arrive pas à comprendre de quel IP il parle avec son _management IP_ donc j'ai pas sû vérifier les points si dessous. Si vous savez y regarder please
-
-Your configuration is most likely good if
-• You can reach your management IP from the jump server
-• You have access to the internet on your proxmox. You can, for instance connect through ssh
-on your server and try to ping www.google.com
-• The vlan configuration will be validated later 
-
 <img width="750" height="350" alt="image" src="https://github.com/user-attachments/assets/7afd5d90-b4b3-4e6c-bf2b-beef780884f6" />
 
 On a été activé le _DHCP_ de l'interface et donné un pool d'adresse de `10.1.0.50` à `10.1.0.100` :
