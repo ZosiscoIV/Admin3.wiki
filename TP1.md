@@ -1,4 +1,4 @@
-# Installation
+# Installation pfSense
 
 On ne va pas trop tarder sur la partie installation mais c'est juste pour préciser qu'on a bien rename les interfaces _LAN_ et _OPT1_ en _MGM_ et _VMNet_.
 
