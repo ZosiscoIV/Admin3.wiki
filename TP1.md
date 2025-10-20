@@ -1,6 +1,6 @@
 # Installation
 
-On ne va pas trop tarder sur la partie installation mais c'est juste pour préciser qu'on a bien rename les interfaces _LAN_ et _OPT1_ en _MGM_ et _VMNet_.
+We will work on the installation section in the near future. We just want to point out that we renamed the interfaces _LAN_ and _OPT1_ to _MGM_ and _VMNet_.
 
 <img width="558" height="337" alt="image" src="https://github.com/user-attachments/assets/d92026b9-7caf-4ae2-bf09-5a47a4336ea0" />
 
@@ -21,7 +21,7 @@ We then went in the parameter of the interface in order to configure it. We acti
 We created a rule _any/any_ for the Firewall of the interface.
 The _any/any_ rule permits all traffic from any source to any destination on any port.
 
-On a ensuite créer une règle _any/any_ pour le Firewall de l'interface.
+Then we created a rule _any/any_ for the _Firewall_ of the interface
 
  <img width="750" height="350" alt="image" src="https://github.com/user-attachments/assets/7afd5d90-b4b3-4e6c-bf2b-beef780884f6" />
 
