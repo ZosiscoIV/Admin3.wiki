@@ -12,3 +12,6 @@ Installation
 
 <img width="989" height="585" alt="image" src="https://github.com/user-attachments/assets/79cfd9d3-cf95-4c01-b4aa-39a02c3f31f7" />
 
+<img width="1191" height="786" alt="image" src="https://github.com/user-attachments/assets/801387cc-bf4b-4d17-bfae-294c883170b7" />
+
+<img width="993" height="765" alt="image" src="https://github.com/user-attachments/assets/d5b2bc99-0231-42b9-80a1-bdadda0fc8a8" />
