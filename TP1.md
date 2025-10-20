@@ -26,7 +26,3 @@ On a été activé le _DHCP_ de l'interface et donné un pool d'adresse de `10.1
 
 <img width="750" height="350" alt="image" src="https://github.com/user-attachments/assets/ebf9f350-95f3-4fa2-ad6a-3aad45af1325" />
 
-IL ME HANTE !!! 0_0
-
-<img width="1500" height="1001" alt="image" src="https://github.com/user-attachments/assets/dec9f9f8-9067-42ac-84b9-bf90c019e15d" />
-
