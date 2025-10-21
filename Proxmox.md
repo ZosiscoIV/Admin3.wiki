@@ -31,11 +31,7 @@ We activated the _DHCP_ of the interface and gave a address pool from `10.1.0.50
 
 # Installation Proxmox
 
-On ne va pas trop tarder sur la partie installation car elle est vraiment courte et ça ne serait que du copier-coller des screenshots présent dans le labo.
-
 We wont't explain to much the installation part because it is a small part and there will be only copy-paste of screenshot from the labo.
-
-Les screens ci-dessous montrent qu'on peut bel et bien se connecter au root du Proxmox et accéder au GUI via un navigateur de recherche grâce à l'ip `172.31.80.1:8006`.
 
 The screens below show that we can be connected to the _root_ of the Proxmox and gain access to the GUI thanks to a browser with the _ip_ `172.31.80.1:8006`.
 
@@ -45,15 +41,11 @@ The screens below show that we can be connected to the _root_ of the Proxmox and
 
 # Configuration Proxmox
 
-On a configurer un _Linux bridge_ appelé _vmnets_, on a activer les VLANs et link à l'interface _stuVmNet_ :
-
-We have configured a _Linux bridge_ called _VMNets_. We activited the VLANs and link to the interface _stuVmNet_ :
+We have configured a _Linux bridge_ called _vmnets_. We activited the VLANs and link to the interface _stuVmNet_ :
 
 <img width="750" height="350" alt="image" src="https://github.com/user-attachments/assets/1a7f1dc1-37d2-4be2-b135-f0c01fb65f4b" />
 
 <img width="750" height="350" alt="image" src="https://github.com/user-attachments/assets/597f4b3d-e1b7-4e59-bef7-a319c9430572" />
-
-On a créer un volume _ZFS_ en _RAID1_ (mirror) :
 
 We created a volume _ZFS_ in _RAID1_ (mirror) :
 
