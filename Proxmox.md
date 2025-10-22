@@ -1,3 +1,21 @@
+# Infrastructure
+
+## Network diagram
+
+
+
+## Adressing
+
+| Name | IP |
+|-----------|-----------|
+| fwns0101 | 172.31.80.201 |
+| Name Under Linux | ens19 |
+| Linux Bridge | stuVmNets |
+
+## What is in place
+
+
+
 # Installation pfsense
 
 We don't talk about the installation part because is just to install _pfsense_ on the hypervisor. We just want to point out that we renamed the interfaces _LAN_ and _OPT1_ to _MGM_ and _VMNet_. We can access to the GUI of _pfsense_ with the ip `172.31.80.201`.
