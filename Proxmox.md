@@ -53,6 +53,8 @@ We created a volume _ZFS_ in _RAID1_ (mirror) :
 
 On a ensuite télécharger une image _debian_ sur le disque local de l'_hypervisor_ pour pouvoir l'utiliser à la création d'une futur VM :
 
+Then, we downloaded the image _debian_ on the local disk of the _hypervisor_ to use it for the creation of the futur VM :
+
 <img width="750" height="350" alt="image" src="https://github.com/user-attachments/assets/79cfd9d3-cf95-4c01-b4aa-39a02c3f31f7" />
 
 <img width="750" height="350" alt="image" src="https://github.com/user-attachments/assets/801387cc-bf4b-4d17-bfae-294c883170b7" />
@@ -61,15 +63,21 @@ On a ensuite télécharger une image _debian_ sur le disque local de l'_hypervis
 
 On a créer un VLAN (_vmnets.10_) pour vérifier et valider notre configuration VLAN. Pour le vérifier, on a utilisé la commande :
 
+We created a VLAN (_vmnets.10_) to verify and validate our configuration VLAN. To verificate, we used the command :
+
 ```
 ping 10.1.0.254
 ```
 
 On peut voir que le ping à fonctionné avec succès :
 
+We can see that the ping succesed :
+
 <img width="750" height="350" alt="image" src="https://github.com/user-attachments/assets/d5b2bc99-0231-42b9-80a1-bdadda0fc8a8" />
 
 Pour finir, on a créer une VM à partir de l'image debian télécharger plus tôt. Elle a ensuite été installer et configurer avec des paramètres par défaut sauf quelques exceptions ci-dessous :
+
+Finally, we created a VM from the image _debian_ downloaded earlier. The image has been installed and configured with the default parameters except for the following point :
 
 - Disks: set the size at 8 Go and choose VirtIO Bloc as BUS/Device
 - Network: disable the firewall and add the same vlan tag as the one configured in your firewall (10 for us)
