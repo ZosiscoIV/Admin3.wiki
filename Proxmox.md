@@ -2,7 +2,7 @@
 
 ## Network diagram
 
-<img width="895" height="525" alt="image" src="https://github.com/user-attachments/assets/99dda35c-73b9-47e8-80cf-549d29769d78" />
+<img width="888" height="536" alt="image" src="https://github.com/user-attachments/assets/5b778ad6-787e-462e-b899-cd40deedc2d2" />
 
 ## Adressing
 
