@@ -6,11 +6,34 @@
 
 ## Adressing
 
-| Name | IP |
+### fwns0101
+
+| Name | IPv4 | MAC address |
 |-----------|-----------|
-| fwns0101 | 172.31.80.201 |
-| Name Under Linux | ens19 |
-| Linux Bridge | stuVmNets |
+| stuMgm | 172.31.80.201 | BC:24:11:3C:7F:F4 |
+| stuWan | 172.31.90.1 | BC:24:11:D4:F7:F0 |
+| stuVmNet | / | BC:24:11:DE:9A:62 |
+| vmnets.10 | 10.1.0.254 | BC:24:11:DE:9A:62 |
+
+### hyps0101
+
+| Name | IPv4 | MAC address |
+|-----------|-----------|
+| stuMgm | 172.31.80.1 | BC:24:11:05:44:E1 |
+| stuMig | / | BC:24:11:B5:EA:66 |
+| stuVmNet | / | BC:24:11:8D:9C:A4 |
+| vmnets.10 | 10.1.0.253 | BC:24:11:8D:9C:A4 |
+| stuSan | / | BC:24:11:DE:9A:62 |
+
+### hyps0102
+
+| Name | IPv4 | MAC address |
+|-----------|-----------|
+| stuMgm | 172.31.80.1 | BC:24:11:05:44:E1 |
+| stuMig | / | BC:24:11:B5:EA:66 |
+| stuVmNet | / | BC:24:11:8D:9C:A4 |
+| vmnets.10 | 10.1.0.253 | BC:24:11:8D:9C:A4 |
+| stuSan | / | BC:24:11:DE:9A:62 |
 
 ## What is in place
 
