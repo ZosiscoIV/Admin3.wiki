@@ -103,12 +103,12 @@ Then, we downloaded the image _debian_ on the local disk of the _hypervisor_ to 
 We created a VLAN (_vmnets.10_) to verify and validate our configuration VLAN. To verificate, we used the command :
 
 ```
-ping 10.1.0.254
+ping 10.1.0.253
 ```
 
 We can see that the ping succesed :
 
-<img width="750" height="350" alt="image" src="https://github.com/user-attachments/assets/d5b2bc99-0231-42b9-80a1-bdadda0fc8a8" />
+<img width="750" height="350" alt="image" src="https://github.com/user-attachments/assets/ce52bdec-1d04-49bf-946f-b514efce6c99" />
 
 Finally, we created a VM from the image _debian_ downloaded earlier. The image has been installed and configured with the default parameters except for the following point :
 
