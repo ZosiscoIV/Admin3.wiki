@@ -27,41 +27,32 @@
 
 ## What is in place
 
-* Un pare-feu PfSense servant de routeur entre plusieurs sous-réseaux :
+* A **PfSense firewall** acting as a router between several subnets:
 
-  * WAN → connexion Internet (172.31.90.GID/24)
+  * **WAN** → Internet connection (172.31.90.1/24)
+  * **MGM (management)** → management network (172.31.80.201/24)
+  * **VMNet** → internal network for virtual machines
+  * A **VLAN GID0** is created on VMNet (10.1.0.0/24) to connect the VMs to the Internet.
+  * A **DHCP server** and an **“allow any/any” firewall rule** are configured on this VLAN.
 
-  * MGM (management) → réseau de gestion (172.31.80.2GID/24)
+* A **Proxmox VE hypervisor** installed with a graphical interface:
 
-  * VMNet → réseau interne pour les machines virtuelles
+  * IP address: 172.31.80.1/24
+  * A **network bridge (vmnets)** is created to connect the VMs.
+  * **VLANs** are enabled on this bridge.
+  * A **ZFS RAID 1 storage** is configured.
 
-  * Un VLAN GID0 est créé sur VMNet (10.GID.0.0/24) pour relier les VMs à Internet.
+* A **Debian virtual machine** is deployed on Proxmox:
 
-  * Un serveur DHCP et une règle firewall “allow any/any” sont configurés sur ce VLAN.
+  * Connected to **VLAN 10**.
+  * Has **Internet access** through the PfSense firewall.
 
-* Un hyperviseur Proxmox VE installé avec interface graphique :
+* The entire setup is managed remotely via an **RDP jump server**, and will later host:
 
-  * Adresse IP : 172.31.80.GID/24
+  * A **Windows domain controller**,
+  * A **client workstation**,
+  * Optionally, a **monitoring machine**.
 
-  * Un bridge réseau (vmnets) est créé pour connecter les VMs.
-
-  * Les VLANs sont activés sur ce bridge.
-
-  * Un stockage ZFS en RAID 1 est configuré.
-
-* Une machine virtuelle Debian est déployée sur Proxmox :
-
-  * Connectée au VLAN GID0.
-
-  * Dispose d’un accès Internet via le PfSense.
-
-* L’ensemble est géré à distance via un jump server RDP, et servira plus tard à héberger :
-
-  * Un contrôleur de domaine Windows,
-
-  * Un poste client,
-
-  * Éventuellement une machine de supervision.
 
 # Installation pfsense
 
