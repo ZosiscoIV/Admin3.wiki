@@ -9,7 +9,7 @@
 ### fwns0101
 
 | Name | IPv4 | MAC address |
-|-----------|-----------|
+|-----------|-----------|-----------|
 | stuMgm | 172.31.80.201 | BC:24:11:3C:7F:F4 |
 | stuWan | 172.31.90.1 | BC:24:11:D4:F7:F0 |
 | stuVmNet | / | BC:24:11:DE:9A:62 |
@@ -18,17 +18,7 @@
 ### hyps0101
 
 | Name | IPv4 | MAC address |
-|-----------|-----------|
-| stuMgm | 172.31.80.1 | BC:24:11:05:44:E1 |
-| stuMig | / | BC:24:11:B5:EA:66 |
-| stuVmNet | / | BC:24:11:8D:9C:A4 |
-| vmnets.10 | 10.1.0.253 | BC:24:11:8D:9C:A4 |
-| stuSan | / | BC:24:11:DE:9A:62 |
-
-### hyps0102
-
-| Name | IPv4 | MAC address |
-|-----------|-----------|
+|-----------|-----------|-----------|
 | stuMgm | 172.31.80.1 | BC:24:11:05:44:E1 |
 | stuMig | / | BC:24:11:B5:EA:66 |
 | stuVmNet | / | BC:24:11:8D:9C:A4 |
@@ -37,7 +27,41 @@
 
 ## What is in place
 
+* Un pare-feu PfSense servant de routeur entre plusieurs sous-réseaux :
 
+  * WAN → connexion Internet (172.31.90.GID/24)
+
+  * MGM (management) → réseau de gestion (172.31.80.2GID/24)
+
+  * VMNet → réseau interne pour les machines virtuelles
+
+  * Un VLAN GID0 est créé sur VMNet (10.GID.0.0/24) pour relier les VMs à Internet.
+
+  * Un serveur DHCP et une règle firewall “allow any/any” sont configurés sur ce VLAN.
+
+* Un hyperviseur Proxmox VE installé avec interface graphique :
+
+  * Adresse IP : 172.31.80.GID/24
+
+  * Un bridge réseau (vmnets) est créé pour connecter les VMs.
+
+  * Les VLANs sont activés sur ce bridge.
+
+  * Un stockage ZFS en RAID 1 est configuré.
+
+* Une machine virtuelle Debian est déployée sur Proxmox :
+
+  * Connectée au VLAN GID0.
+
+  * Dispose d’un accès Internet via le PfSense.
+
+* L’ensemble est géré à distance via un jump server RDP, et servira plus tard à héberger :
+
+  * Un contrôleur de domaine Windows,
+
+  * Un poste client,
+
+  * Éventuellement une machine de supervision.
 
 # Installation pfsense
 
