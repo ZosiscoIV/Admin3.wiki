@@ -1,3 +1,12 @@
+# Authors
+
+| firstname | Name  | Pseudo GitHub |
+| :----------: | :-------------: | :-----------------: |
+| Cyril | Lamand | Crocrodile03 |
+| Antoine | Bontems | ZosiscoIV |
+| Nathan | Lemaire | Akanaifu |
+| Alexis | Demarcq | Saint-Patic |
+
 # Infrastructure
 
 ## Network diagram
