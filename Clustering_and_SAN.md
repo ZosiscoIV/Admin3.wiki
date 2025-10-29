@@ -5,6 +5,17 @@
 | Linux Bridge | stuVmNets | stuVmNets |
 
 
+Following some issues, we had to reset the hypervisors and for the ZFS part, the disks can't be used anymore without doing that manipulation :
+
+```
+sudo wipefs -a /dev/sdb
+sudo wipefs -a /dev/sdc
+
+sudo sgdisk --zap-all /dev/sdb
+sudo sgdisk --zap-all /dev/sdc
+```
+
+
 For this lab, we started by creating a second hypervisor and a second VM on the 1st hypervisor (hyps0101) :
 
 
