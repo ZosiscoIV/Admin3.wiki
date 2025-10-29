@@ -23,7 +23,9 @@ For this lab, we started by creating a second hypervisor and a second VM on the 
 Then we created the 3 Linux Bridges on each of the 2 hypervisors :
 
 
-<img width="1092" height="99" alt="image" src="https://github.com/user-attachments/assets/81eb8de1-b18d-4278-a0de-16bbb3e9db6c" />
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/e1b22a95-adb0-40e1-ba66-13013fcd9d48" />
+
+
 
 We then created the cluster on hyps0101 : 
 
