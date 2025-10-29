@@ -3,3 +3,16 @@
 | MAC address | bc:24:11:8d:9c:a4 | bc:24:11:93:87:df |
 | Name Under Linux | ens19 | ens19 |
 | Linux Bridge | stuVmNets | stuVmNets |
+
+
+For this lab, we started by creating a second hypervisor and a second VM on the 1st hypervisor (hyps0101) :
+
+
+
+Then we created the 3 Linux Bridges on each of the 2 hypervisors :
+
+
+<img width="1092" height="99" alt="image" src="https://github.com/user-attachments/assets/81eb8de1-b18d-4278-a0de-16bbb3e9db6c" />
+
+
+
