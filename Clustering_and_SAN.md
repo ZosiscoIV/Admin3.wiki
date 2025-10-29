@@ -8,11 +8,11 @@
 Following some issues, we had to reset the hypervisors and for the ZFS part, the disks can't be used anymore without doing that manipulation :
 
 ```
-wipefs -a /dev/sdb
-wipefs -a /dev/sdc
+wipefs -a /dev/vdb
+wipefs -a /dev/vdc
 
-sgdisk --zap-all /dev/sdb
-sgdisk --zap-all /dev/sdc
+sgdisk --zap-all /dev/vdb
+sgdisk --zap-all /dev/vdc
 ```
 
 
