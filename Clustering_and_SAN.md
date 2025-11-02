@@ -49,7 +49,17 @@ Then me created the LVM :
 <img width="595" height="343" alt="Capture d’écran 2025-11-02 1326565555555555555555555" src="https://github.com/user-attachments/assets/f05900f8-f4cd-4b67-929b-3f2306523fc8" />
 
 
+### Validation
 
+VMs can ping eachother before migration :
 
+<img width="669" height="242" alt="Capture d’écran 2025-11-02 134827" src="https://github.com/user-attachments/assets/990e3bc4-fb09-4d7d-81fc-663a406b67fe" />
 
+We then start the migration : 
+
+<img width="599" height="249" alt="Capture d’écran 2025-11-02 135701" src="https://github.com/user-attachments/assets/6d38bb2d-0cce-4720-9e17-3915051bfcf4" />
+
+We can see that during the migration, the pings were still going through and the VM is on the other hypervisor now :
+
+<img width="1705" alt="Capture d’écran 2025-11-02 135938" src="https://github.com/user-attachments/assets/7b6f6450-224b-4551-b91a-208bd554e877" />
 
