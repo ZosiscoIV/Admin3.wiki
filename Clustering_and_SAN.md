@@ -33,7 +33,11 @@ We then created the cluster on hyps0101 :
 
 
 The second one joined succesfully :
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/39e84a47-28cd-4c03-93d3-b793dc1deb94" />
+<img width="1909" alt="image" src="https://github.com/user-attachments/assets/c6d7b607-f56b-4643-8656-51bb98b2ee68" />
+
+The new network diagram now looks like this :
+
+<img width="140" height="71" alt="image" src="https://github.com/user-attachments/assets/4ab78327-fc22-4215-94ea-8cd0bcd404b9" />
 
 
 
