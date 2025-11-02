@@ -32,6 +32,9 @@ We then created the cluster on hyps0101 :
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/ec58a2a9-01b8-4b87-b750-6bfe08017c92" />
 
 
+The second one joined succesfully :
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/39e84a47-28cd-4c03-93d3-b793dc1deb94" />
+
 
 
 
