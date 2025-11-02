@@ -37,7 +37,18 @@ The second one joined succesfully :
 
 The new network diagram now looks like this :
 
-<img width="140" height="71" alt="image" src="https://github.com/user-attachments/assets/4ab78327-fc22-4215-94ea-8cd0bcd404b9" />
+<img width="893" height="538" alt="diagram" src="https://github.com/user-attachments/assets/8d8b43b6-c825-4878-8955-e204a9edc349" />
+
+
+We created the iSCSI : 
+
+<img width="595" height="232" alt="image" src="https://github.com/user-attachments/assets/1a257fb9-0cab-447b-b804-fd7b1cf363b6" />
+
+Then me created the LVM : 
+
+<img width="595" height="343" alt="Capture d’écran 2025-11-02 1326565555555555555555555" src="https://github.com/user-attachments/assets/f05900f8-f4cd-4b67-929b-3f2306523fc8" />
+
+
 
 
 
