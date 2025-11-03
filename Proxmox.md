@@ -11,7 +11,7 @@
 
 ## Network diagram
 
-<img width="888" height="536" alt="image" src="https://github.com/user-attachments/assets/5b778ad6-787e-462e-b899-cd40deedc2d2" />
+<img width="888" height="536" alt="image" src="https://github.com/user-attachments/assets/2a1e1bc3-ae46-4ebd-b1c5-b36b9a5a3ca4" />
 
 ## Adressing
 
