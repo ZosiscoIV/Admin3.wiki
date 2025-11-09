@@ -35,7 +35,7 @@ Check the installation with the commands "dcdiag" and "dcdiag /test:DNS" in the 
 
 We created our users and added them to the students group : 
 
-<img width="868" height="787" alt="image" src="https://github.com/user-attachments/assets/e07cf57a-a8fe-4622-bd02-a53699109b9b" />
+<img width="750" height="550" alt="image" src="https://github.com/user-attachments/assets/e07cf57a-a8fe-4622-bd02-a53699109b9b" />
 
 
 We then connected the workstation and moved it to the computer OU : 
@@ -50,11 +50,11 @@ And we changed the GPOs for :
 
 - The password complexity policy : 
 
-<img width="1205" height="761" alt="image" src="https://github.com/user-attachments/assets/f036b638-8594-4643-b633-bfbd039fedca" />
+<img width="750" height="450" alt="image" src="https://github.com/user-attachments/assets/f036b638-8594-4643-b633-bfbd039fedca" />
 
 - Allowing the users in the students group to use RDP connections : 
 
-<img width="1062" height="632" alt="image" src="https://github.com/user-attachments/assets/99551535-b069-4349-a043-8fc8ae1978f3" />
+<img width="750" height="450" alt="image" src="https://github.com/user-attachments/assets/99551535-b069-4349-a043-8fc8ae1978f3" />
 
 
 ## Questions
