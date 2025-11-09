@@ -54,46 +54,46 @@ And we changed the GPOs for :
 
 - Allowing the users in the students group to use RDP connections : 
 
-**à faire**
+<img width="1062" height="632" alt="image" src="https://github.com/user-attachments/assets/99551535-b069-4349-a043-8fc8ae1978f3" />
 
 
 ## Questions
 
-### 1. What does the acronym "fsmo" stand for in this course? Briefly explain the
-associated concept.
+### 1. What does the acronym "FSMO" stand for in this course? Briefly explain the associated concept.
 
-**FSMO** (*Flexible Single Master Operations*) désigne les rôles uniques attribués à certains contrôleurs de domaine pour éviter les conflits.  
-Il existe **5 rôles FSMO** :
+**FSMO** (*Flexible Single Master Operations*) refers to unique roles assigned to specific domain controllers to avoid conflicts.  
+There are **5 FSMO roles**:
 
-- **Schema Master** : gère les modifications du schéma de l’AD.  
-- **Domain Naming Master** : gère la création et la suppression des domaines.  
-- **RID Master** : distribue des identifiants uniques (RID) aux DC.  
-- **PDC Emulator** : gère les mots de passe, l’heure et les GPO.  
-- **Infrastructure Master** : met à jour les références entre domaines.
+- **Schema Master**: manages changes to the Active Directory schema.  
+- **Domain Naming Master**: manages the creation and deletion of domains.  
+- **RID Master**: distributes unique identifier pools (RIDs) to domain controllers.  
+- **PDC Emulator**: manages passwords, time synchronization, and GPOs.  
+- **Infrastructure Master**: updates cross-domain references.
 
 ---
 
 ### 2. What is a GPO? What is it for?
 
-Un **GPO** (*Group Policy Object*) est un ensemble de règles appliquées automatiquement aux utilisateurs et ordinateurs d’un domaine.  
-Il sert à **centraliser la configuration** et à **uniformiser les politiques** (sécurité, NTP, RDP, mots de passe, etc.).
+A **GPO** (*Group Policy Object*) is a set of rules automatically applied to users and computers within a domain.  
+It is used to **centralize configuration** and **standardize policies** (security, NTP, RDP, password complexity, etc.).
 
 ---
 
 ### 3. In User Groups, what is the difference between a Security Group and a Distribution Group? What are the possible scopes of a Security Group and what does each scope mean?
 
-### Types de groupes
+### Types of Groups
 
-- **Groupe de sécurité** : permet d’**attribuer des permissions** sur les ressources.  
-- **Groupe de distribution** : utilisé uniquement pour **l’envoi d’e-mails** (Exchange).
+- **Security Group**: used to **assign permissions** to access resources.  
+- **Distribution Group**: used only for **sending emails** (Exchange).
 
-### Portées possibles des groupes de sécurité
+### Possible Scopes of Security Groups
 
-| **Portée** | **Description** | **Utilisation typique** |
-|-------------|----------------|--------------------------|
-| **Local au domaine** | S’applique aux ressources du domaine local. | Donner accès à un partage réseau local. |
-| **Global** | Contient des utilisateurs du même domaine. | Regrouper les utilisateurs d’un service. |
-| **Universel** | Peut contenir des membres de toute la forêt. | Créer un groupe commun à plusieurs domaines. |
+| **Scope** | **Description** | **Typical Use** |
+|------------|----------------|-----------------|
+| **Domain Local** | Applies to resources within the local domain. | Grant access to a shared network folder. |
+| **Global** | Contains users from the same domain. | Group users by department or team. |
+| **Universal** | Can include members from any domain in the forest. | Create a group common to multiple domains. |
+
 
 
 
