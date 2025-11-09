@@ -50,11 +50,40 @@ Trois rôles sont spécifique aux domaines :
 * Infrastructure Master :
 
 2. What is a GPO? What is it for?
+
+C’est un ensemble de paramètres de configuration qui permet d’administrer de manière centralisée les postes et utilisateurs d’un domaine Active Directory.
+
+Les GPO peuvent s’appliquer :
+
+* à des utilisateurs (ex. : interdire l’accès au Panneau de configuration) 
+* ou à des ordinateurs (ex. : imposer une configuration réseau, activer RDP, définir une politique de mot de passe, etc.).
+
+Les GPO sont liées à des conteneurs AD :
+* Site
+* Domaine
+* OU (Organizational Unit)
+
 3. In User Groups, what is the difference between a Security Group and a Distribution
 Group? What are the possible scopes of a Security Group and what does each
 scope mean?
 
+Et quels sont les scopes (portées) possibles d’un Security Group ?
 
+_Security Group_
+
+* Utilisé pour gérer les autorisations et la sécurité.
+
+* Sert à attribuer des droits d’accès à des ressources (fichiers, imprimantes, partages, etc.).
+
+* Peut aussi être utilisé dans les GPO.
+
+_Distribution Group_
+
+* Utilisé uniquement pour la messagerie (dans Microsoft Exchange).
+
+* Sert à envoyer des e-mails à plusieurs utilisateurs à la fois.
+
+* Ne peut pas être utilisé pour attribuer des permissions.
 
 
 
