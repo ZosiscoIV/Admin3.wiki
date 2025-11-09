@@ -33,6 +33,28 @@ Check the installation with the commands "dcdiag" and "dcdiag /test:DNS" in the 
 
 ## Managing AD with the ADUC Console
 
+We created our users and added them to the students group : 
+
+<img width="868" height="787" alt="image" src="https://github.com/user-attachments/assets/e07cf57a-a8fe-4622-bd02-a53699109b9b" />
+
+
+We then connected the workstation and moved it to the computer OU : 
+
+**à faire**
+
+And we changed the GPOs for :
+
+- The NTP settings :
+
+**à faire**
+
+- The password complexity policy : 
+
+<img width="1205" height="761" alt="image" src="https://github.com/user-attachments/assets/f036b638-8594-4643-b633-bfbd039fedca" />
+
+- Allowing the users in the students group to use RDP connections : 
+
+**à faire**
 
 
 ## Questions
