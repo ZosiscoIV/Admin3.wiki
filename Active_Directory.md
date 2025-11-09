@@ -46,7 +46,7 @@ And we changed the GPOs for :
 
 - The NTP settings :
 
-**à faire**
+<img width="1267" height="635" alt="image" src="https://github.com/user-attachments/assets/9651c870-f5c9-40c7-afcf-220e78776876" />
 
 - The password complexity policy : 
 
