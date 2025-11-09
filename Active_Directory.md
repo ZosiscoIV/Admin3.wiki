@@ -107,18 +107,6 @@ _Distribution Group_
 
 * Ne peut pas être utilisé pour attribuer des permissions.
 
-<html>
-<body>
-<!--StartFragment-->
-Type de groupe | Usage principal | Peut définir des permissions ?
--- | -- | --
-Security Group | Contrôle d’accès, GPO | ✅ Oui
-Distribution Group | Communication (e-mails) | ❌ Non
-
-<!--EndFragment-->
-</body>
-</html>
-
 
 
 
