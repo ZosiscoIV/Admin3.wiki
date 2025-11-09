@@ -8,6 +8,8 @@ For the server, we had to install the drivers to be able to see the disk :
 
 <img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/36a21c0f-dba3-44d9-8404-d0b4fbc94791" />
 
+## Domain configuration
+
 Then we were able to configure it :
 
 <img width="291" height="347" alt="image" src="https://github.com/user-attachments/assets/545f8a2b-3ad8-43b0-b43c-26081623ea7f" />
@@ -24,8 +26,33 @@ Script setup AD
 
 <img width="496" height="430" alt="image" src="https://github.com/user-attachments/assets/da32a46a-cbbd-4e49-a8f4-6d083f3a8e19" />
 
+Check the installation with the commands "dcdiag" and "dcdiag /test:DNS" in the command prompt. 
+
+<img width="1027" height="579" alt="image" src="https://github.com/user-attachments/assets/139740b6-ed0a-4f59-adbb-2831ac57f5e4" />
 
 
+## Managing AD with the ADUC Console
+
+
+
+## Questions
+1. What does the acronym "fsmo" stand for in this course? Briefly explain the
+associated concept.
+
+Il s'agit de l'ancien terme pour désigner les DC (Domain Controller). Ca signifie Flexible Single Master Operations.
+
+Il y a cinq rôles de maîtres d’opérations au total. Deux rôles sont uniques pour toute la forêt :
+* Schema Master : 
+* Domain Naming Master :
+Trois rôles sont spécifique aux domaines :
+* RID Master :
+* PDC Emulator : 
+* Infrastructure Master :
+
+2. What is a GPO? What is it for?
+3. In User Groups, what is the difference between a Security Group and a Distribution
+Group? What are the possible scopes of a Security Group and what does each
+scope mean?
 
 
 
