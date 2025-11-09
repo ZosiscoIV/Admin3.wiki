@@ -58,54 +58,43 @@ And we changed the GPOs for :
 
 
 ## Questions
-1. What does the acronym "fsmo" stand for in this course? Briefly explain the
+
+### 1. What does the acronym "fsmo" stand for in this course? Briefly explain the
 associated concept.
 
-Il s'agit de l'ancien terme pour désigner les DC (Domain Controller). Ca signifie Flexible Single Master Operations.
+**FSMO** (*Flexible Single Master Operations*) désigne les rôles uniques attribués à certains contrôleurs de domaine pour éviter les conflits.  
+Il existe **5 rôles FSMO** :
 
-Il y a cinq rôles de maîtres d’opérations au total. Deux rôles sont uniques pour toute la forêt :
-* Schema Master : 
-* Domain Naming Master :
-Trois rôles sont spécifique aux domaines :
-* RID Master :
-* PDC Emulator : 
-* Infrastructure Master :
+- **Schema Master** : gère les modifications du schéma de l’AD.  
+- **Domain Naming Master** : gère la création et la suppression des domaines.  
+- **RID Master** : distribue des identifiants uniques (RID) aux DC.  
+- **PDC Emulator** : gère les mots de passe, l’heure et les GPO.  
+- **Infrastructure Master** : met à jour les références entre domaines.
 
-2. What is a GPO? What is it for?
+---
 
-C’est un ensemble de paramètres de configuration qui permet d’administrer de manière centralisée les postes et utilisateurs d’un domaine Active Directory.
+### 2. What is a GPO? What is it for?
 
-Les GPO peuvent s’appliquer :
+Un **GPO** (*Group Policy Object*) est un ensemble de règles appliquées automatiquement aux utilisateurs et ordinateurs d’un domaine.  
+Il sert à **centraliser la configuration** et à **uniformiser les politiques** (sécurité, NTP, RDP, mots de passe, etc.).
 
-* à des utilisateurs (ex. : interdire l’accès au Panneau de configuration) 
-* ou à des ordinateurs (ex. : imposer une configuration réseau, activer RDP, définir une politique de mot de passe, etc.).
+---
 
-Les GPO sont liées à des conteneurs AD :
-* Site
-* Domaine
-* OU (Organizational Unit)
+### 3. In User Groups, what is the difference between a Security Group and a Distribution Group? What are the possible scopes of a Security Group and what does each scope mean?
 
-3. In User Groups, what is the difference between a Security Group and a Distribution
-Group? What are the possible scopes of a Security Group and what does each
-scope mean?
+### Types de groupes
 
-Et quels sont les scopes (portées) possibles d’un Security Group ?
+- **Groupe de sécurité** : permet d’**attribuer des permissions** sur les ressources.  
+- **Groupe de distribution** : utilisé uniquement pour **l’envoi d’e-mails** (Exchange).
 
-_Security Group_
+### Portées possibles des groupes de sécurité
 
-* Utilisé pour gérer les autorisations et la sécurité.
+| **Portée** | **Description** | **Utilisation typique** |
+|-------------|----------------|--------------------------|
+| **Local au domaine** | S’applique aux ressources du domaine local. | Donner accès à un partage réseau local. |
+| **Global** | Contient des utilisateurs du même domaine. | Regrouper les utilisateurs d’un service. |
+| **Universel** | Peut contenir des membres de toute la forêt. | Créer un groupe commun à plusieurs domaines. |
 
-* Sert à attribuer des droits d’accès à des ressources (fichiers, imprimantes, partages, etc.).
-
-* Peut aussi être utilisé dans les GPO.
-
-_Distribution Group_
-
-* Utilisé uniquement pour la messagerie (dans Microsoft Exchange).
-
-* Sert à envoyer des e-mails à plusieurs utilisateurs à la fois.
-
-* Ne peut pas être utilisé pour attribuer des permissions.
 
 
 
