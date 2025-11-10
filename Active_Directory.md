@@ -24,7 +24,7 @@ After, we install the Active Directory Domain Service, DHCP, DNS and File Sharin
 
 <img width="704" height="504" alt="image" src="https://github.com/user-attachments/assets/8753c60c-d24b-416d-afd3-ccfad7df3821" />
 
-This is the script to create our Active Directory with our settings :
+This is the script to create our Active Directory Domain Service with our settings :
 
 <img width="496" height="430" alt="image" src="https://github.com/user-attachments/assets/da32a46a-cbbd-4e49-a8f4-6d083f3a8e19" />
 
