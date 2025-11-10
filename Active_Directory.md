@@ -14,7 +14,7 @@ Then we were able to configure it :
 
 <img width="291" height="347" alt="image" src="https://github.com/user-attachments/assets/545f8a2b-3ad8-43b0-b43c-26081623ea7f" />
 
-Install driver network and add ip, we change the name srvs0101
+Install driver network and add ip, we change the name for srvs0101:
 
 <img width="913" height="367" alt="image" src="https://github.com/user-attachments/assets/1c5d7940-c16d-4900-aea1-f7f782494a96" />
 
