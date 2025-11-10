@@ -2,6 +2,8 @@ Before starting the lab, we'll need to make some space for the ISOs, for that, w
 
 <img width="374" height="261" alt="image" src="https://github.com/user-attachments/assets/f32b4b0c-490d-4391-ae52-5fee4cad69cb" />
 
+## Installation Windows
+
 We then created 2 VMs, one server and one client,
 
 For the server, we had to install the drivers to be able to see the disk : 
@@ -14,17 +16,33 @@ Then we were able to configure it :
 
 <img width="291" height="347" alt="image" src="https://github.com/user-attachments/assets/545f8a2b-3ad8-43b0-b43c-26081623ea7f" />
 
-Install driver network and add ip, we change the name for srvs0101:
+Install driver network and add ip for the ethernet. We change the name to srvs0101 too:
 
 <img width="913" height="367" alt="image" src="https://github.com/user-attachments/assets/1c5d7940-c16d-4900-aea1-f7f782494a96" />
 
-install roles
+After, we install the Active Directory Domain Service, DHCP, DNS and File Sharing :
 
 <img width="704" height="504" alt="image" src="https://github.com/user-attachments/assets/8753c60c-d24b-416d-afd3-ccfad7df3821" />
 
-Script setup AD
+This is the script to create our Active Directory with our settings :
 
 <img width="496" height="430" alt="image" src="https://github.com/user-attachments/assets/da32a46a-cbbd-4e49-a8f4-6d083f3a8e19" />
+
+```
+Import-Module ADDSDeployment
+Install-ADDSForest `
+-CreateDnsDelegation:$false `
+-DatabasePath "C:\WINDOWS\NTDS" `
+-DomainMode "Win2025" `
+-DomainName "nathan.lab" `
+-DomainNetbiosName "NATHAN" `
+-ForestMode "Win2025" `
+-InstallDns:$true `
+-LogPath "C:\WINDOWS\NTDS" `
+-NoRebootOnCompletion:$false `
+-SysvolPath "C:\WINDOWS\SYSVOL" `
+-Force:$true
+```
 
 Check the installation with the commands "dcdiag" and "dcdiag /test:DNS" in the command prompt. 
 
@@ -81,12 +99,12 @@ It is used to **centralize configuration** and **standardize policies** (securit
 
 ### 3. In User Groups, what is the difference between a Security Group and a Distribution Group? What are the possible scopes of a Security Group and what does each scope mean?
 
-### Types of Groups
+_**Types of Groups**_
 
 - **Security Group**: used to **assign permissions** to access resources.  
 - **Distribution Group**: used only for **sending emails** (Exchange).
 
-### Possible Scopes of Security Groups
+_**Possible Scopes of Security Groups**_
 
 | **Scope** | **Description** | **Typical Use** |
 |------------|----------------|-----------------|
