@@ -58,7 +58,7 @@ We created our users and added them to the students group :
 
 We then connected the workstation and moved it to the computer OU : 
 
-**à faire**
+<img width="318" height="167" alt="image" src="https://github.com/user-attachments/assets/eed8b948-afb5-4421-b6ca-f8745eeb210f" />
 
 And we changed the GPOs for :
 
