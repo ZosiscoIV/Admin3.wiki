@@ -55,10 +55,13 @@ We created our users and added them to the students group :
 
 <img width="750" height="550" alt="image" src="https://github.com/user-attachments/assets/e07cf57a-a8fe-4622-bd02-a53699109b9b" />
 
-
 We then connected the workstation and moved it to the computer OU : 
 
 <img width="318" height="167" alt="image" src="https://github.com/user-attachments/assets/eed8b948-afb5-4421-b6ca-f8745eeb210f" />
+
+We can see here the users is able to see the OU :
+
+<img width="618" height="361" alt="image" src="https://github.com/user-attachments/assets/b5a24cca-189e-4739-ac40-99bc729c2540" />
 
 And we changed the GPOs for :
 
