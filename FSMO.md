@@ -2,7 +2,7 @@
 
 ## Prerequisite
 
-## FSMO
+## Schema Master
 
 ## Domain Naming Master
 
