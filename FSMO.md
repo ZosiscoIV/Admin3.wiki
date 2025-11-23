@@ -44,6 +44,9 @@ The Infrastructure Master is responsible of the inter-domain synchronisation of 
 # Questions
 
 ## 1. What are the impacts of each FSMO role crashing?
+
+See above in each section. ⏫
+
 ## 2. What strategies could you put in place to minimize these impacts in an organization?
 
 # Deliverables
