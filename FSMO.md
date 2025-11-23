@@ -49,4 +49,26 @@ See above in each section. ⏫
 
 ## 2. What strategies could you put in place to minimize these impacts in an organization?
 
+
+
 # Deliverables
+
+- Pour RID Master, PDC Emulator et Infrastructure Master)
+
+    - Ouvrir Active Directory Users and Computers.
+    - Clic droit sur le domaine → Operations Masters.
+    - Choisir l’onglet correspondant (RID, PDC, Infrastructure).
+    - Click Change.
+
+- Pour Schema Master
+
+    - Ouvrir ADSI Edit.
+    - Connexion à Default Naming Context.
+    - Clic droit → Operations Master.
+    - Click Change.
+
+- Pour Domain Naming Master
+
+    - Ouvrir Active Directory Domains and Trusts.
+    - Clic droit → Operations Master.
+    - Click Change.
