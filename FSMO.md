@@ -49,11 +49,27 @@ See above in each section. ⏫
 
 ## 2. What strategies could you put in place to minimize these impacts in an organization?
 
+- Having at least two DCs per domain
+    - So if one of them goes down, the other can still manage users and computers. It's also possible to change the roles between them if one dies.
 
+- Put a Global Catalog (GC) on all DCs
+    - It helps the Infrastructure Master role the most and makes sure searches in the forest still work even if a DC is down.
+
+- Doing backups
+    - So you can restore a DC if needed.
+
+- Test FSMO role transfers
+    - So you know what to do if a DC fails.
+
+- Monitor your DCs
+    - Pretty self-explanatory, just making sure that everything looks fine.
+
+- Having network redundancy
+    - If a link goes down, DCs can still communicate and users can still log in.
 
 # Deliverables
 
-- Pour RID Master, PDC Emulator et Infrastructure Master)
+- Pour RID Master, PDC Emulator et Infrastructure Master
 
     - Ouvrir Active Directory Users and Computers.
     - Clic droit sur le domaine → Operations Masters.
