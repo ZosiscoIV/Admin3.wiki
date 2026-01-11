@@ -1,8 +1,3 @@
-BEN LHAJ Rayane\
-EL MAZANI Mohamed Mokhtar\
-HOEDENAEKEN Nicolas\
-ZEBIRI Saâd
-
 <details>
 <summary><h2>Initial Access</h2></summary>
 
@@ -38,8 +33,8 @@ We did NOT configure the LAN interface during installation.
 
 After reboot, we assigned interfaces through the CLI:
 
-- **WAN**: Interface attached to stuWan  
-- **LAN**: Interface attached to stuMgm → IP `172.31.80.202/24`  
+- **WAN**: Interface attached to stuWan
+- **LAN**: Interface attached to stuMgm → IP `172.31.80.202/24`
 - **OPT1**: Remaining interface
 
 We made sure **NOT** to enable DHCP on any interface during CLI configuration.
@@ -88,8 +83,8 @@ We enabled DHCP on OPT2:
 
 We tested connectivity from pfSense:
 
-1. **First attempt failed** - ping to `1.1.1.1` and `www.google.com` didn't work  
-2. We discovered the gateway was set to `192.31.90.254` instead of `172.31.90.254`  
+1. **First attempt failed** - ping to `1.1.1.1` and `www.google.com` didn't work
+2. We discovered the gateway was set to `192.31.90.254` instead of `172.31.90.254`
 3. After correcting to `172.31.90.254`, both pings succeeded
 
 **pfSense configuration was complete.**
@@ -176,8 +171,8 @@ From the Proxmox shell, we successfully pinged pfSense at `10.2.0.1`, confirming
 
 We created a test VM with these specifications:
 
-- OS: Debian ISO  
-- Disk: 8GB, VirtIO Block, on ZFS storage  
+- OS: Debian ISO
+- Disk: 8GB, VirtIO Block, on ZFS storage
 - Network: Bridge `vmnets`, VLAN tag `20`, firewall disabled
 
 ![6](https://github.com/NicoHoed/Admin-III/blob/main/doc/Capture_decran_2025-10-20_161316.png)
@@ -221,7 +216,7 @@ Navigate to `https://hyp-01.lab.ephec-ti.be`
 
 ![alt](https://github.com/NicoHoed/EPHEC-Admin-III/blob/main/doc/1-4.png)
 
-- **Username:** `stu02`    
+- **Username:** `stu02`
 - **Password:** `*****`
 
 You will be able to see the different available hypervisors.

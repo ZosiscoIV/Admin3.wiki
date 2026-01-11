@@ -1,8 +1,3 @@
-BEN LHAJ Rayane\
-EL MAZANI Mohamed Mokhtar\
-HOEDENAEKEN Nicolas\
-ZEBIRI Saâd
-
 <details>
 <summary><h2>Overview</h2></summary>
 
@@ -35,7 +30,7 @@ When attempting to join the second hypervisor to the cluster, we encountered the
 ![error-cluster-join](https://github.com/NicoHoed/Admin-III/blob/main/doc/Pasted%20image%2020251102212341.png)
 
 > `* this host already contains virtual guests`
-> 
+>
 > Proxmox does not allow a hypervisor with existing virtual machines to join a cluster. The cluster join process requires a clean hypervisor.
 
 We deleted the VM from `hyp0202` and successfully joined the hypervisor to the cluster on the second attempt.
@@ -60,12 +55,14 @@ After successfully creating the cluster, we deployed a second VM on `hyp0201` (t
 Both hypervisors were configured with three dedicated network bridges:
 
 **SAN Bridge** (MTU 9000): For high-speed storage communication
-   - `hyp0201`: `10.250.0.2/24`
-   - `hyp0202`: `10.250.0.102/24`
+
+- `hyp0201`: `10.250.0.2/24`
+- `hyp0202`: `10.250.0.102/24`
 
 **Migration Bridge**: Dedicated network for VM live migration
-   - `hyp0201`: `10.250.1.2/24`
-   - `hyp0202`: `10.250.1.102/24`
+
+- `hyp0201`: `10.250.1.2/24`
+- `hyp0202`: `10.250.1.102/24`
 
 **VM Network Bridge**: VLAN-aware bridge for virtual machine traffic (no IP)
 
@@ -143,10 +140,12 @@ During and after the migration, we monitored connectivity by running a ping test
 ### Post-Migration Verification
 
 After the migration completed:
+
 - The VM was confirmed to be running on `hyp0202`
 - Network connectivity was restored immediately
 
 The clustering and SAN configuration has been successfully completed.
+
 </details>
 
 <details>
@@ -164,9 +163,8 @@ To enable high availability and shared storage, we must configure a storage stac
 ![alt](https://github.com/NicoHoed/EPHEC-Admin-III/blob/main/doc/2-2.png)
 
 - iSCSI is a protocol that connects servers to storage resources over a TCP/IP network, providing low-level block access to remote disks.
-- It allows multiple hypervisors to treat a networked Logical Unit Number (LUN) as if it were a locally attached physical drive. 
+- It allows multiple hypervisors to treat a networked Logical Unit Number (LUN) as if it were a locally attached physical drive.
 - This shared access is the foundation of our cluster, enabling virtual machines to move between physical hosts without moving their data.
-   
 
 **Add a new LVM volume via `Datacenter > Storage > Add > LVM`:**
 
@@ -189,6 +187,7 @@ Use the iSCSI disk as the base storage :
 **The SAN is now fully functional and visible: our infrastructure successfully integrates both the iSCSI raw block storage and the LVM layer acting as the management system on top**
 
 ![alt](https://github.com/NicoHoed/EPHEC-Admin-III/blob/main/doc/2-6.png)
+
 </details>
 
 <details>

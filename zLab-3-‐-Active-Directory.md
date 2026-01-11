@@ -1,8 +1,3 @@
-BEN LHAJ Rayane\
-EL MAZANI Mohamed Mokhtar\
-HOEDENAEKEN Nicolas\
-ZEBIRI Saâd
-
 <details>
 <summary><h2>Overview</h2></summary>
 
@@ -72,7 +67,7 @@ We started the VM and launched the Windows Server 2025 installer.
 
 During installation, the installer couldn't detect the 50GB disk because Windows doesn't include drivers natively.
 
-**Solution**: 
+**Solution**:
 
 ![13](https://github.com/NicoHoed/Admin-III/blob/main/doc/3-13.png)
 
@@ -182,6 +177,7 @@ Install-ADDSForest `
 ```
 
 Parameters used:
+
 - **DomainName**: grp2_hyps1.lab (DNS domain name, using .lab TLD as instructed)
 - **DomainNetbiosName**: GRP2HYPS1 (NetBIOS name)
 - **InstallDns**: Automatic DNS installation and configuration
@@ -192,6 +188,7 @@ The promotion took 3-5 minutes and **automatically restarted** the server.
 ### Post-Promotion Login
 
 After reboot, we logged in with:
+
 - Username: `GRP2HYPS1\Administrator`
 - Password: `*****`
 
@@ -215,6 +212,7 @@ Get-ADDomainController | Select-Object Name, IPv4Address, IsGlobalCatalog
 ```
 
 **Expected results**:[1][4]
+
 - dcdiag: All tests "passed"
 - FSMO: All 5 roles on DC-LAB01
 - Domain: grp2_hyps1.lab with NetBIOS GRP2HYPS1
@@ -252,6 +250,7 @@ Get-DhcpServerv4OptionValue -ScopeId 10.2.0.0
 ```
 
 **DHCP Configuration**:
+
 - Scope: 10.2.0.101 - 10.2.0.111
 - Gateway (Router): 10.2.0.254
 - DNS Server: 10.2.0.10 (DC itself)
@@ -333,6 +332,7 @@ Get-ADUser -Identity "melmzn" -Properties MemberOf | Select-Object Name, MemberO
 **Cause**: We forgot to configure the **VLAN Tag 20** on CLIENT-LAB01 as well.
 
 **Solution**:
+
 1. Proxmox → VM 4023 → Hardware → Network Device → Edit
 2. Set **VLAN Tag: 20**
 3. Restarted the VM
@@ -401,6 +401,7 @@ After reboot, we tested logging in with our domain user:
 3. **Login successful**
 
 **Verification**:
+
 ```powershell
 # Check logged-in account
 whoami
@@ -420,6 +421,7 @@ whoami /groups
 By default, computers are placed in the built-in "Computers" container (not an OU). We moved CLIENT-LAB01 to our custom OU:
 
 On **DC-LAB01**, in Active Directory Users and Computers (ADUC):
+
 1. Navigate to **grp2_hyps1.lab** → **Computers** container
 2. Found **CLIENT-LAB01**
 3. Right-click → Move...
@@ -474,6 +476,7 @@ We enabled Remote Desktop access for the Students group:
    - Added **GRP2HYPS1\Students** to **Remote Desktop Users** group
 
 **Testing RDP**:
+
 ```powershell
 # On CLIENT-LAB01, verify Students group is in Remote Desktop Users
 Get-LocalGroupMember -Group "Remote Desktop Users"
@@ -551,16 +554,19 @@ grp2_hyps1.lab
 ### Group Policy Objects
 
 **GPO 1: Password Policy** (Linked to domain)
+
 - Minimum length: 8 characters
 - Complexity: Enabled
 - History: 5 passwords
 - Max age: 90 days
 
 **GPO 2: NTP Configuration** (Linked to domain)
+
 - NTP Server: time.windows.com
 - Type: NTP
 
 **GPO 3: Allow RDP for Students** (Linked to OU=Computers)
+
 - Students → Remote Desktop Users
 
 </details>
