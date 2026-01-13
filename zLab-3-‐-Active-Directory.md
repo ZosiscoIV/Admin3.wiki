@@ -506,51 +506,6 @@ Get-GPResultantSetOfPolicy -ReportType Html -Path C:\rsop.html
 <details>
 <summary><h2>Final Configuration Summary</h2></summary>
 
-### Network Architecture
-
-```
-                 Internet
-                     |
-                     |
-              ┌──────▼──────┐
-              │  Firewall   │
-              │ 10.2.0.254  │
-              └──────┬──────┘
-                     |
-      ┌──────────────┴──────────────┐
-      |         VLAN 20              |
-      |       10.2.0.0/24            |
-      └──────────────┬───────────────┘
-                     |
-      ┌──────────────┼───────────────┐
-      |              |                |
- ┌────▼────┐    ┌───▼────┐     ┌────▼────┐
- │ DC-LAB01│    │CLIENT  │     │ DHCP    │
- │10.2.0.10│    │-LAB01  │     │ Pool    │
- │         │    │ DHCP   │     │10.2.0.  │
- │ Roles:  │    │        │     │101-111  │
- │ AD DS   │    │        │     └─────────┘
- │ DNS     │    │        │
- │ DHCP    │    │        │
- │ Files   │    │        │
- └─────────┘    └────────┘
-```
-
-### Active Directory Structure
-
-```
-grp2_hyps1.lab
-├─ OU=Users
-│   └─ melmzn (Melmzn MOHAMED)
-│
-├─ OU=Groups
-│   └─ Students (Global Security Group)
-│       └─ Members: melmzn
-│
-└─ OU=Computers
-    └─ CLIENT-LAB01
-```
-
 ### Group Policy Objects
 
 **GPO 1: Password Policy** (Linked to domain)
@@ -568,5 +523,133 @@ grp2_hyps1.lab
 **GPO 3: Allow RDP for Students** (Linked to OU=Computers)
 
 - Students → Remote Desktop Users
+
+</details>
+
+<details>
+<summary><h1>Tips, Troubleshooting & FAQ</h1></summary>
+
+<details>
+<summary><h2>How can I manage the windows server ?</h2></summary>
+
+This is the win-serv machine :
+
+![alt](https://github.com/NicoHoed/EPHEC-Admin-III/blob/main/doc/32-1.png)
+
+When you log in, you should see this dashboard which is usefull to configure and manage everything :
+
+![alt](https://github.com/NicoHoed/EPHEC-Admin-III/blob/main/doc/32-2.png)
+
+You can acces a lot of tools using the `Tools` button :
+
+![alt](https://github.com/NicoHoed/EPHEC-Admin-III/blob/main/doc/32-3.png)
+
+In the `Active Directory Users and Computers` tool. You can see our windows client machine :
+
+![alt](https://github.com/NicoHoed/EPHEC-Admin-III/blob/main/doc/32-16.png)
+
+</details>
+
+<details>
+<summary><h2>How to add an OU (organizational Unit) ?</h2></summary>
+
+![alt](https://github.com/NicoHoed/EPHEC-Admin-III/blob/main/doc/32-14.png)
+
+</details>
+
+<details>
+<summary><h2>How to add a user ?</h2></summary>
+
+With the `Active Directory Users and Computers` tool. You can see all of the users :
+
+![alt](https://github.com/NicoHoed/EPHEC-Admin-III/blob/main/doc/32-4.png)
+
+To create a new one, you can do this :
+
+![alt](https://github.com/NicoHoed/EPHEC-Admin-III/blob/main/doc/32-5.png)
+
+Then you enter the user informations :
+
+![alt](https://github.com/NicoHoed/EPHEC-Admin-III/blob/main/doc/32-6.png)
+
+![alt](https://github.com/NicoHoed/EPHEC-Admin-III/blob/main/doc/32-7.png)
+
+You can see the user has been added successfully :
+
+![alt](https://github.com/NicoHoed/EPHEC-Admin-III/blob/main/doc/32-8.png)
+
+</details>
+
+<details>
+<summary><h2>How can I add a user to a group ?</h2></summary>
+
+You can see in the Groups OU (Organizational Units) that we already have a `Students` group :
+
+![alt](https://github.com/NicoHoed/EPHEC-Admin-III/blob/main/doc/32-9.png)
+
+To add a user to this group, you should go in the Users OU, then, right click on the user and select `Add to a group...`
+
+![alt](https://github.com/NicoHoed/EPHEC-Admin-III/blob/main/doc/32-10.png)
+
+Then you can enter the object name (the `Students` group) :
+
+![alt](https://github.com/NicoHoed/EPHEC-Admin-III/blob/main/doc/32-11.png)
+
+You can see that the user was successfully added to the group :
+
+![alt](https://github.com/NicoHoed/EPHEC-Admin-III/blob/main/doc/32-12.png)
+
+![alt](https://github.com/NicoHoed/EPHEC-Admin-III/blob/main/doc/32-13.png)
+
+</details>
+
+<details>
+<summary><h2>How to create a new group ?</h2></summary>
+
+![alt](https://github.com/NicoHoed/EPHEC-Admin-III/blob/main/doc/32-15.png)
+
+</details>
+
+<details>
+<summary><h2>How to manage Group Policy ?</h2></summary>
+
+![alt](https://github.com/NicoHoed/EPHEC-Admin-III/blob/main/doc/32-17.png)
+
+![alt](https://github.com/NicoHoed/EPHEC-Admin-III/blob/main/doc/32-18.png)
+
+Here, i'm gonna create a `test` group policy. You can go to security settings > account policies and change settings about passwords and accounts.
+
+![alt](https://github.com/NicoHoed/EPHEC-Admin-III/blob/main/doc/32-19.png)
+
+This is an exemple of password policy :
+
+![alt](https://github.com/NicoHoed/EPHEC-Admin-III/blob/main/doc/32-20.png)
+
+</details>
+
+<details>
+<summary><h2>Lab questions</h2></summary>
+
+### 1. What does the acronym "FSMO" stand for? Briefly explain the associated concept.
+
+FSMO stands for **Flexible Single Master Operations**
+
+Active Directory typically uses a multi-master model where any Domain Controller (DC) can make changes.
+However, for certain critical tasks where conflicts would be disastrous, a single DC is designated as the "Master" to handle that specific role. There are five FSMO roles (such as Schema Master or PDC Emulator) distributed across the forest and domain.
+
+### 2. What is a GPO? What is it for?
+
+GPO stands for **Group Policy Object**
+
+It is a collection of settings that allow administrators to centrally manage and enforce configurations for users and computers in an AD.
+
+GPOs are used to automate security settings (like password complexity), deploy software, or restrict user actions (like allowing RDP access for specific groups)
+
+### 3. In User Groups, what is the difference between a Security Group and a Distribution Group? What are the possible scopes and their meanings?
+
+- **Security Group:** Used to assign permissions to shared resources (files, printers, or RDP access) and can also be used as email distribution lists.
+- **Distribution Group:** Used strictly for email distribution lists; they cannot be used to assign security permissions to resources.
+
+</details>
 
 </details>
